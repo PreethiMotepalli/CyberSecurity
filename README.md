@@ -37,8 +37,11 @@ Cybersecurity student with hands-on lab experience in SOC operations, network an
 * Cross-checked pslist against psscan to rule out hidden processes, and triaged 8 malfind hits, assessing them as Windows Defender engine behaviour because none had PE headers.
 * Documented the investigation in a GitHub write-up with a UTC timeline, mapped network connections to PIDs, recorded one unusual parent-child relationship (the capture tool itself) as expected and benign, and stated the lab's limitations.
 
-### Full Attack Simulation & Network Traffic Analysis
-* Executed complete kill-chain simulations in isolated virtual environments (reconnaissance, exploitation, privilege escalation) and captured raw packets with **Wireshark** to identify Indicators of Compromise (IOCs).
+### Network Traffic Analysis with WireShark
+* Built an isolated VirtualBox lab (Kali attacker, Metasploitable2 target, host-only network, snapshots) and verified containment by confirming the target could not reach the internet.
+* Captured 4 packet traces (3,150 packets) with tcpdump covering baseline traffic, an Nmap SYN and service scan, and Telnet, FTP and HTTP logins, with SHA-256 hashes recorded for each capture.
+* Identified the Nmap scan in Wireshark and tshark from 1,055 SYN packets across 1,000 distinct ports, a fixed source port, a Win=1024 SYN fingerprint, half-open RST teardown, and the Nmap Scripting Engine user-agent and probe URLs; mapped 22 open services on the target.
+* Demonstrated cleartext exposure by recovering Telnet and FTP credentials with Follow TCP Stream, and wrote defensive recommendations (retire cleartext protocols, HTTPS and cookie flags, default-deny firewall, SYN-burst and scanner-signature alerts) in a documented GitHub write-up with explicit limitations.
 
 ---
 
