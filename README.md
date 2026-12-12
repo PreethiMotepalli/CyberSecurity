@@ -1,7 +1,7 @@
 # Preethi Motepalli
 
 **Location:** Vijayawada, India | **Email:** preethim12202@gmail.com | **Phone:** +91-9502800633  
-**TryHackMe:** [preethim12202](https://tryhackme.com/p/preethim12202) | **GitHub:** [CyberSecurity-Portfolio](https://github.com/PreethiMotepalli/CyberSecurity-Portfolio/tree/main/CTF_Scripts/TryHackMe_Solutions) | **Medium:** [@preethim12202](https://medium.com/@preethim12202/management-wants-a-word-1a603c505ffd)
+**TryHackMe:** [preethim12202](https://tryhackme.com/p/preethim12202) | **GitHub:** [CyberSecurity-Portfolio](https://github.com/PreethiMotepalli/CyberSecurity) | **Medium:** [@preethim12202](https://medium.com/@preethim12202/management-wants-a-word-1a603c505ffd)
 
 ---
 
